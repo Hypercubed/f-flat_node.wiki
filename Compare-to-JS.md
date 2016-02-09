@@ -35,7 +35,7 @@ JavaScript  | F-Flat
 `Math.max(3, 4)` | `3 4 max`
 `Math.min(1, Math.pow(2, 4))` | `1 2 4 ^ min`
 `[1,2,3].map(Math.sqrt)` | `[1 2 3] [ sqrt ] map`
-`[{ x: 3, y: 4 }, etc... ].map(function(p) { return p.x })` | `[{ x: 3 y: 4 }  etc... ] [ x: @ ] map`
+`[{ x: 3, y: 4 }, ... ].map(p => p.x)` | `[{ x: 3 y: 4 }  ... ] [ x: @ ] map`
 
 ## Control Flow
 
