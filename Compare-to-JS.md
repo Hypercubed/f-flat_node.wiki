@@ -3,7 +3,7 @@
 JavaScript  | F-Flat
 ---|---
 `3`  | `3`
-`3.1415`  | `3`.1415`
+`3.1415`  | `3.1415`
 *no complex numbers* | `i`
 `'Hello world!'`  | `'Hello world!'`
 ``` `3 === ${1+2}` ``` | ``` `3 === ${1 2 +}` ```
