@@ -1,18 +1,38 @@
-```forth
-"Hello, world!" println
+```
+f♭> "Hello, world!" println
+Hello, world!
+[]
 ```
 
-```forth
-[ "Hello, world!" println ] "hi" def
-hi
+```
+f♭> ["Hello, world!" println] eval
+Hello, world!
+[]
 ```
 
-```forth
-[ "Hello, " swap + "!" + println ] "hi2" def
-"world" hi2
+```
+f♭> ["Hello, world!" println] "hi" def
+[]
+
+f♭> hi
+Hello, world!
+[]
 ```
 
-```forth
-[ [ hi2 ] map drop ] "hiall" def
-["world" "everyone"] hiall
+```
+f♭> [ "Hello, " swap + "!" + println ] "hito" def
+[]
+
+f♭> "world" hi2
+Hello, world!
+[]
+```
+
+```
+f♭> [ [ hito ] * eval ] "hiall" def
+[]
+
+f♭> ["world" "everyone"] hiall
+Hello, world!
+Hello, everyone!
 ```
