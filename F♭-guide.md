@@ -48,7 +48,7 @@
 ## Word definition convention
 
 - should be lower kebab-case
-- inquisitive words (typically boolean returning functions) should end with question mark (?)
+- inquisitive words (typically boolean returning functions) should end with question mark (`?`)
   - `string?`, `zero?`, `prime?`
 - procedures should be verbs
   - `dup`, `dip`, `drop`
