@@ -1,10 +1,10 @@
 ## `+`
 Add
-- list concatination/function composition
+- list concatenation/function composition
 - boolean or
 - object assign/assoc
 - arithmetic addition
-- string concatination
+- string concatenation
 
 ## `-`
 Minus
@@ -23,7 +23,7 @@ div
 - boolean nand
 - string split
 - array/string slice
-- arithmetic divistion
+- arithmetic division
 
 ## `>>`
 right shift
@@ -32,26 +32,28 @@ right shift
 - Sign-propagating right shift
 
 ## `<<`
-Left shift
+left shift
 - push/snoc
 - object merge
 - Left shift
 
 ## `choose`
 conditional (ternary) operator
+
 ( boolean [A] [B] -> [A|B] )
 
 ## `@`
 returns the item at the specified index in a sequence
+
 ( seq index -> item )
 
 ## `i`
 push the imaginary number 0+1i
 
 ## `infinity`
-pushes the Infinity
+pushes Infinity
 
 ## `cmp`
-pushes 0 if rhs and lhs are equal
-pushes - if lhs is > rhs
-pushes -1 otherwise
++ pushes 0 if rhs and lhs are equal
++ pushes - if lhs is > rhs
++ pushes -1 otherwise
