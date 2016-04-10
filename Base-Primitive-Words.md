@@ -38,17 +38,18 @@ Left shift
 - Left shift
 
 ## `choose`
+conditional (ternary) operator
+( boolean [A] [B] -> [A|B] )
 
 ## `@`
-at
+returns the item at the specified index in a sequence
+( seq index -> item )
 
 ## `i`
 push the imaginary number 0+1i
 
 ## `infinity`
 pushes the Infinity
-
-## `@`
 
 ## `cmp`
 pushes 0 if rhs and lhs are equal
