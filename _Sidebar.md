@@ -10,9 +10,9 @@
 
 3. Words (Functions)
   - Internal
-    - [[Primitive-Words---Stack-Machine]]
-    - [[Primitive-Words---Base]]
-    - [[Primitive-Words---Core]]
+    - [[Stack-Machine]]
+    - [[Base]]
+    - [[Core]]
 
 4. Examples
   - [[Hello,-world!]]
