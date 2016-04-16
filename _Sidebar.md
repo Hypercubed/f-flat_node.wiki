@@ -8,7 +8,7 @@
 
 2. Data Types
   - [[Compare-to-JS]]
-  - [[F♭ JSON <<]]
+  - [[F♭ JSON]]
 
 3. Words (Functions)
   - Internal
