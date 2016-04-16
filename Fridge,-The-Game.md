@@ -2,7 +2,6 @@
 
 ```
 [
-[
   clear-screen
   'You are in a fridge. What do you want to do?' println
   '1. Try to get out.' println
