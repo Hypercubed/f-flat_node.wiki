@@ -3,10 +3,13 @@
 ```
 [
   clear-screen
-  'You are in a fridge. What do you want to do?' println
-  '1. Try to get out.' println
-  '2. Eat.' println
-  '3. Die.' println
+  [
+    'You are in a fridge. What do you want to do?'
+    '1. Try to get out.'
+    '2. Eat.'
+    '3. Die.'
+  ]
+  println: step
   {
     1: ['You try to get out. You fail. You die.']
     2: [
