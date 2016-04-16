@@ -118,7 +118,7 @@ Including infinity, null, and complex values:
   pi: 4 1 atan *
   complex: 2 4 i * +
   nothing: null
-  everything: infinity
+  everything: 1 0 /
 }
 ```
 
@@ -128,7 +128,7 @@ results in:
 { pi: 3.1415926535897932385
   complex: 2+4i
   nothing: Null
-  everything: 1 0 / }
+  everything: Infinity }
 ```
 
 ## One caveat is that square brackets are lazy, round brackets are not.
