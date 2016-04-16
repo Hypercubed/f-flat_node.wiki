@@ -11,7 +11,7 @@
   - [[F♭ JSON]]
   - [[Immutability]]
 
-3. Words (Functions)
+3. Words
   - Internal
     - [[Stack-Machine]]
     - [[Base]]
