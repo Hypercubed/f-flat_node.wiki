@@ -7,7 +7,7 @@ By definition of the following words F♭ is able to (mostly) parse a superset o
 - `[`      - start a lazy quote
 - `]`      - start end a lazy quote
 - `:`      - convert a string to an atom
-- `.*:$` - macro for creating atoms
+- `{word}:` - macro for creating atoms, same as `"{word}" :`
 
 The following
 
