@@ -8,21 +8,21 @@
   "2. Eat." println
   "3. Die." println
   {
-    1: ["You try to get out. You fail. You die." println]
+    1: ["You try to get out. You fail. You die."]
     2: [
-      "You eat. You eat some more." println
-      "Damn, this food is tasty!" println
-      "You eat so much you die." println
+      "You eat. You eat some more."
+      "Damn, this food is tasty!"
+      "You eat so much you die."
     ]
-    3: ["You die." println]
+    3: ["You die."]
   }
   prompt
   "" println
   @
   dup null?
-  [ "Did not understand." println ]
-  [ eval ]
-  branch
+  [ drop [ "Did not understand." ] ]
+  when
+  println: map
   "" println
   "Play again? write y if you do." println
   prompt
