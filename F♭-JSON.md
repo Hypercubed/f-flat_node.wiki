@@ -131,7 +131,7 @@ results in:
   everything: Infinity }
 ```
 
-## One caveat is that square brackets are lazy, round brackets are not.
+## Square brackets are lazy, round brackets are not.
 
 ```
 {
