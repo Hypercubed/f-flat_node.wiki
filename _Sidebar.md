@@ -6,9 +6,10 @@
   - [[Demo]]
   - [[F♭-guide]]
 
-2. Data Types
+2. Language
   - [[Compare-to-JS]]
   - [[F♭ JSON]]
+  - [[Immutability]]
 
 3. Words (Functions)
   - Internal
