@@ -84,6 +84,9 @@ f♭> 2 sqr
 
 f♭> 3 cube
 [ 4 27 ]
+
+f♭> i sqr
+[ 4 27 -1 ]
 ```
 
 ## Print
