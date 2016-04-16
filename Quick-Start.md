@@ -7,6 +7,8 @@ npm install
 npm start
 ```
 
+**In the following examples it is assumed the stack is clear**
+
 ## The stack
 
 ```
@@ -29,7 +31,27 @@ f♭> clr
 [  ]
 ```
 
-** In the following examples it is assumed the stack is clear **
+## Undo
+
+```
+f♭> 2 5
+[ 2 5 ]
+
+f♭> * 1 +
+[ 11 ]
+
+f♭> !
+[ 39916800 ]
+
+f♭> undo
+[ 11 ]
+
+f♭> undo
+[ 2 5 ]
+
+f♭> undo
+[  ]
+```
 
 ## Math
 
@@ -46,6 +68,22 @@ f♭> 2 dup *
 ```
 f♭> -2 sqrt
 [ 0+1.4142135623730950488i ]
+```
+
+## Definitions
+
+```
+f♭> [ dup * ] sqr: def
+[  ]
+
+f♭> [ dup dup * * ] cube: def
+[  ]
+
+f♭> 2 sqr
+[ 4 ]
+
+f♭> 3 cube
+[ 4 27 ]
 ```
 
 ## Print
@@ -83,6 +121,29 @@ f♭> [ 20 30 40 ]
 
 f♭> length
 [ 3 ]
+```
+
+```
+f♭> [ 1 2 3 ]
+[ [ 1 2 3 ] ]
+
+f♭> [ 4 5 6 ]
+[ [ 1 2 3 ] [ 4 5 6 ] ]
+
+f♭> +
+[ [ 1 2 3 4 5 6 ] ]
+
+f♭> undo
+[ [ 1 2 3 ] [ 4 5 6 ] ]
+
+f♭> <<
+[ [ 1 2 3 [ 4 5 6 ] ] ]
+
+f♭> undo
+[ [ 1 2 3 ] [ 4 5 6 ] ]
+
+f♭> >>
+[ [ [ 1 2 3 ] 4 5 6 ] ]
 ```
 
 ## Maps
