@@ -2,37 +2,37 @@
 
 ```
 [
+[
   clear-screen
-  "You are in a fridge. What do you want to do?" println
-  "1. Try to get out." println
-  "2. Eat." println
-  "3. Die." println
+  'You are in a fridge. What do you want to do?' println
+  '1. Try to get out.' println
+  '2. Eat.' println
+  '3. Die.' println
   {
-    1: ["You try to get out. You fail. You die."]
+    1: ['You try to get out. You fail. You die.']
     2: [
-      "You eat. You eat some more."
-      "Damn, this food is tasty!"
-      "You eat so much you die."
+      'You eat. You eat some more.'
+      'Damn, this food is tasty!'
+      'You eat so much you die.'
     ]
-    3: ["You die."]
+    3: ['You die.']
   }
   prompt
-  "" println
   @
   dup null?
-  [ drop [ "Did not understand." ] ]
+  [ drop [ 'Did not understand.' ] ]
   when
-  println: map
-  "" println
-  "Play again? write y if you do." println
+  '' <<
+  'Play again? write y if you do.' <<
+  println: step
   prompt
-  "y" =
-  [ main ]
-  [ "Thanks for playing." println ]
+  'y' =
+  [ fridge-game ]
+  [ 'Thanks for playing.' println clr ]
   branch
-] main: def
+] fridge-game: def
 
-main
+fridge-game
 ```
 
 Translated from the source at [Happy Learn Haskell Tutorial Vol 1](http://www.happylearnhaskelltutorial.com/1/fridge_the_game.html)
