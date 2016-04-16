@@ -30,5 +30,6 @@
 
 4. Examples
   - [[Hello,-world!]]
+  - [[Fridge, The Game]]
   - [[Concurrency]]
   - [[Project-Euler-solutions]]
