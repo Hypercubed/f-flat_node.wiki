@@ -1,8 +1,9 @@
 1. Introduction
   - [[Introduction]]
   - [[History]]
-  - [[The REPL]]
   - [[Quick Start]]
+  - [[The REPL]]
+  - [[Demo]]
   - [[F♭-guide]]
 
 2. Data Types
