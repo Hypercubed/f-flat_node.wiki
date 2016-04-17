@@ -32,10 +32,15 @@ f♭> 1 2 3 stack
 ```
 
 ## `d++`
-increments the depth counter
+increments the internal d counter, if d > 0 words are pushed to the stack as literals
+
+```
+f♭> d++ drop :d--
+[ drop ]
+```
 
 ## `d--`
-decrements the depth counter
+decrements the d counter
 
 ## `quote`
 pushes a quotation maker onto the stack
