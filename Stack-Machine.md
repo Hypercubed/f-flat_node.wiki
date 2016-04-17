@@ -57,7 +57,7 @@ f♭> 1 2 3 depth
 [ 1 2 3 3 ]
 ```
 
-## `require`
+## `load`
 loads and runs a ff or json file
 
 ( {string} -> {any} )
@@ -92,6 +92,16 @@ set flag to auto-undo on error
 ( {boolean} -> )
 
 # Dictionary words
+
+## `;`
+defines a word
+
+( {string|atom} [A] -> )
+
+```
+f♭> sqr: [ dup * ] ;
+[ ]
+```
 
 ## `define`
 defines a set of words from an object
