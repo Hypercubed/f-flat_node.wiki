@@ -73,10 +73,10 @@ f♭> -2 sqrt
 ## Definitions
 
 ```
-f♭> [ dup * ] sqr: def
+f♭> sqr: [ dup * ] ;
 [  ]
 
-f♭> [ dup dup * * ] cube: def
+f♭> cube: [ dup dup * * ] ;
 [  ]
 
 f♭> 2 sqr
