@@ -30,8 +30,8 @@ fridge-game:
     println: foreach
     prompt
     'y' =
-    [ fridge-game ]
-    [ 'Thanks for playing.' println clr ]
+      [ fridge-game ]
+      [ 'Thanks for playing.' println clr ]
     branch
   ];
 
