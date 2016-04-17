@@ -12,8 +12,8 @@ JavaScript  | F-Flat
 `3.1415`  | `3.1415`
 `0x0F` | `0x0F`
 *no complex numbers* | `i`
-`'Hello world!'`  | `'Hello world!'`
-`"Hello world!"`  | `"Hello world!"`
+`'Hello world!'`  | `'Hello world!'` (doesn't support unicode escapes)
+`"\u0048\u0065\u006C\u006C\u006F\u0020\u0077\u006F\u0072\u006C\u0064"`  | `"\u0048\u0065\u006C\u006C\u006F\u0020\u0077\u006F\u0072\u006C\u0064"`  (supports unicode escapes)
 ``` `3 === ${1+2}` ``` | ``` `3 === $(1 2 +)` ```
 `true` | `true`
 `[1,2,3]` | `[1 2 3]` (commas are options)
