@@ -2,7 +2,7 @@
 
 JavaScript  | F-Flat
 ---|---
-console.log("Hello World!") | "Hello World!" println
+`console.log("Hello World!")` | `"Hello World!" println`
 
 ## Literals
 
